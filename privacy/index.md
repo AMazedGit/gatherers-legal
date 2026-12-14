@@ -1,8 +1,8 @@
 # Privacy Policy
 
-*Apps published by [DEVELOPER NAME] · Last updated: 14 December 2026*
+*Apps published by Julien Marocco · Last updated: 14 December 2026*
 
-This page explains how the apps published by [DEVELOPER NAME] ("I", "me") handle your information. The general principles below apply to every app. Each app then has its own section describing exactly what it uses.
+This page explains how the apps published by Julien Marocco ("I", "me") handle your information. The general principles below apply to every app. Each app then has its own section describing exactly what it uses.
 
 **Apps covered**
 
@@ -53,10 +53,7 @@ Gatherers Pro is sold through the App Store. The app checks your purchase status
 
 Deleting the app removes its data from your device. To delete the data synced to iCloud, open the Settings app, tap your name, then iCloud, Manage Account Storage (or Manage Storage), Gatherers, and delete its data.
 
-<!-- Template for another app:
-## App name
-One-line description. What it stores, which permissions it asks for and why, which services it contacts, purchases.
--->
+
 
 ## Children
 
@@ -72,4 +69,4 @@ If this policy changes, I will update this page and the "Last updated" date abov
 
 ## Contact
 
-[DEVELOPER NAME] · [CONTACT EMAIL](mailto:CONTACT_EMAIL)
+Julien Marocco · [CONTACT EMAIL](julien.marocco@gmail.com)
