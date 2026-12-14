@@ -2,7 +2,7 @@
 
 Need help with one of my apps, found a bug, or have an idea? I'd love to hear from you.
 
-**Email: [CONTACT EMAIL](mailto:julien.marocco@gmail.com?subject=Support)**
+**Email: [CONTACT EMAIL](mailto:amazedbrane@gmail.com?subject=Support)**
 
 I usually reply within a few days. Please include the app name, your device and iOS version, and steps to reproduce the problem.
 
