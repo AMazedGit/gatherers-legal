@@ -69,4 +69,4 @@ If this policy changes, I will update this page and the "Last updated" date abov
 
 ## Contact
 
-Julien Marocco · [CONTACT EMAIL](julien.marocco@gmail.com)
+Julien Marocco · [CONTACT EMAIL](amazedbrane@gmail.com)
